@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdnext-lab"
+version = "0.1.0"
+description = "Toy simulation of HBM capacity inversion and unified KV pools for sparse-attention MoE serving (PD Next)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["pdnext_lab"]
